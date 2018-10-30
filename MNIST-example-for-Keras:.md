@@ -73,3 +73,8 @@ print('Test loss:', score[0])
 print('Test accuracy:', score[1])
 ```
 [Quelle](https://github.com/keras-team/keras/blob/master/examples/mnist_cnn.py)
+
+* [Conv2D](https://keras.io/layers/convolutional/#conv2d)
+* [MaxPooling2D](https://keras.io/layers/pooling/#maxpooling2d)
+* [Dense](https://keras.io/layers/core/)
+* [Dropout](https://keras.io/layers/core/#dropout)
