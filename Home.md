@@ -1,3 +1,4 @@
 Welcome to the DeepRain wiki!
 
-[ML Buch](http://mbmlbook.com/MurderMystery.html)
+* [ML Buch IOS](http://mbmlbook.com/MurderMystery.html)
+* [Nielsen](http://neuralnetworksanddeeplearning.com/chap1.html)
