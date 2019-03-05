@@ -21,3 +21,4 @@ Anschließend kann Jupyter-Notebook über den Browser geöffnet werden mit:
 ```
 localhost:8888
 ```
+Der Token, falls gefragt, lautet: DeepRain
