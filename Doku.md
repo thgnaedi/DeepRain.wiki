@@ -22,6 +22,9 @@ In unserem Projekt soll mithilfe von neuronalen Netzen das Lernen aus bisherigen
 Literaturverzeichnis
 
 Andre Gensler et. al.: Deep Learning for Solar Power Forecasting – AnApproach Using Autoencoder andLSTM Neural Networks 2018. Online verfügbar unter https://www.researchgate.net/profile/Andre_Gensler/publication/313590613_Deep_Learning_for_solar_power_forecasting_-_An_approach_using_AutoEncoder_and_LSTM_Neural_Networks/links/5acf275baca2723a3344e0f3/Deep-Learning-for-solar-power-forecasting-An-approach-using-AutoEncoder-and-LSTM-Neural-Networks.pdf, zuletzt geprüft am 10.03.2019.
+
 Christoph Fröhlich (2019): Sonne, Regen, Schneefall: Warum zeigen alle Wetter-Apps etwas anderes an? Wird es heute nochmal sonnig? Muss ich für den Wochenendtrip einen Regenschirm einpacken? Immer mehr Menschen nutzen Wetter-Apps für die Wettervorhersage. Doch warum spuckt eigentlich jede andere Ergebnisse aus? Stern.de. Online verfügbar unter https://www.stern.de/digital/smartphones/wetter-app--warum-zeigt-eigentlich-jede-eine-andere-vorhersage-an--8153322.html, zuletzt geprüft am 11.03.2019.
+
 Georgevici, Adrian Iustin; Terblanche, Marius (2019): Neural networks and deep learning: a brief introduction. In: Intensive care medicine. DOI: 10.1007/s00134-019-05537-w.
+
 Hanif, Muhammad; Tahir, Muhammad Atif; Rafi, Muhammad; Shaikh, Furqan (2019): Flood Detection Using Social Media Big Data Streams. In: Sherif Sakr und Albert Y. Zomaya (Hg.): Encyclopedia of Big Data Technologies, Bd. 18. Cham: Springer International Publishing, S. 761–771.
