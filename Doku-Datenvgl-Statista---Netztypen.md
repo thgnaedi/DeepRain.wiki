@@ -20,8 +20,8 @@ Die Syntetischen Daten beinhalten Nur eine konstante Windstärke in stets die se
 Das Netz wird nun über mehrere Epochen auf 2000 unterschiedlichen Sampels Trainiert und anschließend auf ein neu generiertes Sample angewendet. Das so entstehende Ergebnis wird dann mit dem Label verglichen und bewertet.
 Untenstehende Abbildung zeigt die Ausgabe des Netzes zu eben diesem neu generierten Sample.
 
-![ToDo Bild einfügen (Label/ausgabe/diff)](https://upload.wikimedia.org/wikipedia/commons/2/21/OpenGL_Tutorial_TODO.png)
+![ToDo Bild einfügen (Label/ausgabe/diff)](https://raw.githubusercontent.com/thgnaedi/DeepRain/CNN_Modeling/Docs/CNN_images/01_CNN_simple.png)
 
 Das Linke Bild zeigt die Ausgabe des Netzes, das Mittlere Bild zeigt das gewünschte Label. Rechts ist der Betrag der Differenz beider Bilder dargestellt.
 
-//Jetzt Auswertung und Fazit, dann nächster Netztyp
+Das linke Bild weist nur sehr schwache Ausprägungen auf, regenfreie Gebiete gibt es keine. Einzelne starke Merkmale, wie der Helle Punkt im Label oben rechts der mitte, lassen sich in der prediction erahnen, sind aber noch sehr weit von dem Gewünschten Wert entfernt. Dennoch genügt diese sehr schwache Ausgabe als erste Motivation.
