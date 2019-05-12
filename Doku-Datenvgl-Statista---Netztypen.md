@@ -1,3 +1,7 @@
+## ToDo:
+Training auf echte Bilder
+Sigmoid im letzten layer = suboptimal!
+
 # Netzarchitekturen:
 
 Die Radarbilder sind als 2D graustufen Bilder abgespeichert. Für die Verarbeitung solcher Daten eignen sich grundsätzlich Convolution Layer bzw. Netze sehr gut, da diese, im gegensatz zu Fully-Connected layern, Lokale zusammenhänge berücksichtigen können und so hoffentlich eine gute Vorhersage treffen können.
