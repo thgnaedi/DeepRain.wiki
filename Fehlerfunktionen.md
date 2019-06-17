@@ -1,4 +1,6 @@
 ### Vorgehen: [vgl hier](https://github.com/thgnaedi/DeepRain/blob/master/NetworkTypes/extendet_CNN_test.py)
+## Vorgehen als IPythonNotebook : /NetworkTypes/Fehlerfunktion_Trainieren_bsp.ipynb [vgl hier](https://github.com/thgnaedi/DeepRain/blob/master/NetworkTypes/Fehlerfunktion_Trainieren_bsp.ipynb)
+
 Anpassen der Fehlerfunktion in dem Skript [tfModels.py](https://github.com/thgnaedi/DeepRain/blob/master/NetworkTypes/tfModels.py) in Zeile 50:
 ```python
 model.compile(loss="mean_squared_error", optimizer='adam')
