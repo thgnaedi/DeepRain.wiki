@@ -1,4 +1,4 @@
-### Make Conda env available for notebook:
+### Make Conda env available for jupyter-notebook:
 * activate your environment:
 ```
 conda activate collectData
