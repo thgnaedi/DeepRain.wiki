@@ -1,4 +1,17 @@
-token : /?token=DeepRain
+### Make Conda env available for notebook:
+* activate your environment:
+```
+conda activate collectData
+```
+* install ipykernel into your environment
+```
+conda install -c anaconda ipykernel
+```
+* make the installed kernel visible for jupyter
+```
+python -m ipykernel install --user --name=collectData
+```
+done =)
 
 ### Start Notebook on VM:
 
