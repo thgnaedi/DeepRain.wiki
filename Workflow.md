@@ -19,7 +19,8 @@ python DWDtoPngScript.py -i ~/somePath -o ~/someTargetPath -v 2.55
 the argument -i ~/somePath should be the same path wich you used for the DWD_Crawler with parameter -o, this is the location of the unpacked files. With -o you can set the target destination and -v 2.55 is necessary for the linear transformation. For additional Informations see the [Usage Reamde](https://github.com/thgnaedi/DeepRain/blob/master/Data/Readme.md) or for background information the [Wiki-Page](https://github.com/thgnaedi/DeepRain/wiki/Convert-radardata-to-pngs)
 
 ## 3) convert Images to Training-Data
-ToDo: https://github.com/thgnaedi/DeepRain/blob/master/Data/Anwendung%20simple_image_script.ipynb
+To convert the images (png) to samples for the Network you can use the [simple_image_script.py](https://github.com/thgnaedi/DeepRain/blob/master/Data/simple_image_script.py). Here you can select how many time steps you want to feed into the network and how many time steps you want to predict. You can also select a area of interest for your testcase and rescale the images/arrays for the network if necessary.
+A german example can be found in [this notebook](https://github.com/thgnaedi/DeepRain/blob/master/Data/Anwendung%20simple_image_script.ipynb) a simple english example can also be found in the __main__ section of the [simple_image_script.py](https://github.com/thgnaedi/DeepRain/blob/master/Data/simple_image_script.py). make sure you set up the right path to the previously unpacked images. All parameters are explained in the example, for a quick start you can let those parameters as they are (exept the path variable which is pointing to an invalid directory).
 
 ## 4) ToDo:
 * select net-architecture
